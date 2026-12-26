@@ -108,6 +108,22 @@
 更细的依赖图与分层说明见 `docs/代码结构.md`。
 
 
+## 版本控制
+
+- 远程仓库：<https://github.com/xiongmiaozai/MatogeDerive>（私有），主分支 `main`，本地已跟踪 `origin/main`
+- 排除口径见 `.gitignore`：**源码进，产物不进**。不进仓库的有 `项目/`、`logs/`、`reports/`、`manifests/`、`webcache*/`、`thumb_cache/`、`__pycache__/`、`tests/*.png`、`tests/_seam_tmp/`、含本机绝对路径或账号凭据的 `projects.json` / `settings.json` / `account.json` / `keep_rules.json`、第三方参考 `references/`、示例包本体 `docs/ctm_demo/Matoge_CTM_*/`
+- 入库体积约 5.5 MB / 120 个文件，图标（`assets/`）和 CTM 模板占了大部分
+
+**push 卡住时先挂代理。** 本机 GitHub 直连的 DNS 时好时坏（常解析到被污染的 `57.155.x`，连 21 秒超时），`git` 只认环境变量、不认 `http.proxy` 配置项：
+
+```powershell
+$env:ALL_PROXY = "socks5h://127.0.0.1:12450"    # SakuraCat 的混合端口，socks5h 让代理解 DNS
+$env:NO_PROXY  = "localhost,127.0.0.1,::1"
+git push
+```
+
+---
+
 ## 依赖
 
 - Python 3.9+（本机：`C:\Users\lulu\AppData\Local\Programs\Python\Python312\python.exe`，3.12.7）
