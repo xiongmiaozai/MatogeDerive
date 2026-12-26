@@ -1,0 +1,44 @@
+# ── Python 缓存 ──
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# ── 运行时产物（可随时重建） ──
+项目/
+logs/
+reports/
+manifests/
+thumb_cache/
+webcache/
+webcache_account/
+_broken_20261224/
+
+# ── 测试产物与截图（跑 tests/shot*.py 可重生成） ──
+tests/*.png
+tests/_seam_tmp/
+tests/无缝报告_*
+
+# ── 本机状态与外泄风险（含绝对路径 / 账号凭据） ──
+projects.json
+settings.json
+account.json
+keep_rules.json
+*.lnk
+
+# ── 归档与外部参考 ──
+archive/backups/
+docs/ctm_demo/*.zip
+
+# ── 系统垃圾 ──
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ── 文档示例包本体（脚本 _build_*.py 可重生成） ──
+docs/ctm_demo/Matoge_CTM_Demo/
+docs/ctm_demo/Matoge_CTM_TwoWood/
+docs/ctm_demo/*.png
+
+# ── 第三方参考项目（别人的代码，不进本仓） ──
+references/
