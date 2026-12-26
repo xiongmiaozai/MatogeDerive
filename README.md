@@ -124,6 +124,14 @@ git push
 
 ---
 
+## 许可
+
+MIT License，见 [LICENSE](LICENSE)。你可以自由使用、修改、分发、商用，只需保留版权声明与许可声明；本软件按「现状」提供，不含任何担保。
+
+Minecraft 资源包与材质本身的版权归原作者，本工具只做格式与分辨率转换，不主张对转换产物的权利。
+
+---
+
 ## 依赖
 
 - Python 3.9+（本机：`C:\Users\lulu\AppData\Local\Programs\Python\Python312\python.exe`，3.12.7）
