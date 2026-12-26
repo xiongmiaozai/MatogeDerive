@@ -4,6 +4,45 @@
 
 **官网：<https://texnavi.com/matoge>** —— 软件顶栏「关于」窗口内嵌的就是这个页面，作者作品、Bilibili 链接都在上面。
 
+<p align="center">
+  <img src="docs/screens/banner.jpg" alt="MatogeDerive" width="100%">
+</p>
+
+## 界面一览
+
+一个母包进来，四个页面把它派生成不同尺寸、不同游戏版本、不同基岩格式的包。
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screens/ui-projects.jpg" alt="项目页"><br>
+      <sub><b>项目</b> —— 一个源包就是一个项目，卡片带封面、派生记录与适配版本</sub>
+    </td>
+    <td width="50%">
+      <img src="docs/screens/ui-derive.jpg" alt="尺寸转化页"><br>
+      <sub><b>尺寸转化</b> —— 跑完不只给数字，还逐文件列出改了没改、改成多少</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screens/ui-migrate.jpg" alt="版本转化页"><br>
+      <sub><b>版本转化</b> —— 母包原地不动，另出一份目标版本镜像；版本号读 jar 不认目录名</sub>
+    </td>
+    <td width="50%">
+      <img src="docs/screens/ui-bedrock.jpg" alt="基岩转换页"><br>
+      <sub><b>基岩转换</b> —— 金属、自发光、粗糙度、视差高度一次写进 MERS</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/screens/ui-flow.jpg" alt="五步操作流程" width="100%">
+</p>
+
+五步之外没有隐藏菜单：① 添加包 → ② 选目标 → ③ 开始派生 → ④ 看明细 → ⑤ 打包成 zip。
+
+> 演示动画（72 秒，四个页面 + 五步流程）的渲染器在 `tools/demo_film/render_guide.py`，分镜与音效打点见 `docs/演示动画脚本.md`。
+
 ## 目录
 
 2026-12-26 起代码按功能分成 5 个包，根目录只留两个入口和数据文件。**包内模块的资源定位统一走根锚点 `paths.ROOT`**（`from paths import ROOT`），不再用 `Path(__file__).parent` 反推根目录——包目录深了一层，反推会指错。
