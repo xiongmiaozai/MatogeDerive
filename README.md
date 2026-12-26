@@ -110,7 +110,7 @@
 
 ## 版本控制
 
-- 远程仓库：<https://github.com/xiongmiaozai/MatogeDerive>（私有），主分支 `main`，本地已跟踪 `origin/main`
+- 远程仓库：<https://github.com/xiongmiaozai/MatogeDerive>（公开），主分支 `main`，本地已跟踪 `origin/main`
 - 排除口径见 `.gitignore`：**源码进，产物不进**。不进仓库的有 `项目/`、`logs/`、`reports/`、`manifests/`、`webcache*/`、`thumb_cache/`、`__pycache__/`、`tests/*.png`、`tests/_seam_tmp/`、含本机绝对路径或账号凭据的 `projects.json` / `settings.json` / `account.json` / `keep_rules.json`、第三方参考 `references/`、示例包本体 `docs/ctm_demo/Matoge_CTM_*/`
 - 入库体积约 5.5 MB / 120 个文件，图标（`assets/`）和 CTM 模板占了大部分
 
